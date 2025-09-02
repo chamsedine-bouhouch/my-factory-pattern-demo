@@ -15,8 +15,8 @@ This project demonstrates a simple implementation of the **Factory / Registry pa
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/chamsedine-bouhouch/my-factory-pattern-demo.git
+cd my-factory-pattern-demo
 npm install
 ```
 ## ▶️ Run the Project
@@ -29,7 +29,7 @@ npm run build
 ```
 ## 📂 Project Structure
 ```bash
-your-repo-name/
+my-factory-pattern-demo/
 ├── src/
 │   ├── registry.ts   # Registry / Factory implementation
 │   ├── index.ts      # Entry point
